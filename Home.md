@@ -3,10 +3,6 @@
 ## Production
 You can find the app hosted on [Github Pages](https://gopperman.github.io/car-rentals/).
 
-**One import disclaimer:** In order for requests to the API to work, you must enable CORS in your browser. There are several handy tools that help with that. I like this [Chrome Extension](https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi).
-
-If you attempt to make a `no-cors` request to HotWire, they send an opaque response that isn't super useful. [Some other people have had this problem](https://github.com/danasilver/hotwire). 
-
 ## Tools and Frameworks
 
 ### JS
