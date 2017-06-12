@@ -17,7 +17,6 @@ This app takes advantage of `fetch()` and promises to make asynchronous requests
 #### React
 This app uses React.js for, well, everything. React's dead-simple state management, clean abstraction, and very performant reconciliation lifecycle for rendering components makes it preferable to Backbone or Angular.
 
-
 For the most part, components are delegated only the information they need to render themselves. Each component has a single-purpose and concerns are separated as much as possible. Information is passed down one-way from parent components to their children. Presentation components are only allowed to mutate their own state, and only contain the state information necessary to do their jobs.
 
 Redux could be used to great effect here, but might be overkill for an app this size.
@@ -28,6 +27,9 @@ Lodash has a ton of convenient features for manipulating objects. `_.get` cuts t
 #### For a complete list of modules used in this project, check out [package.json](https://github.com/gopperman/car-rentals/blob/master/package.json).
 
 ### CSS/Sass
+
+Styles are located in `src/App.scss` and `src/styles`
+
 I'm using Sass as a CSS preprocessor, and BEM as a class-naming convention. All the styles are loaded into a single SCSS file, rather than each component importing its own stylesheet.
 
 ## Debugging / Testing
