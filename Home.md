@@ -1,10 +1,37 @@
 # Car Rentals
 
 ## Production
-You can find the app hosted on [Github Pages](https://gopperman.github.io/car-rentals/)
+You can find the app hosted on [Github Pages](https://gopperman.github.io/car-rentals/).
 
-**One import disclaimer:** In order for requests to the API to work, you must enable CORS in your browser. There are several handy chrome extensions that help with that. I like this [Chrome Extension](https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi)
+**One import disclaimer:** In order for requests to the API to work, you must enable CORS in your browser. There are several handy chrome extensions that help with that. I like this [Chrome Extension](https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi). 
+
+## Tools and Frameworks
+
+### JS
+
+#### ES6
+This app uses ES6 Javascript syntax. Once you know it, it produces cleaner code that is easier to read. Using `const` is a great way to force immutability in functions, which also helps with code legibility and helps prevent bugs and sloppy coding.
+
+This app takes advantage of `fetch()` and promises to make asynchronous requests to the HotWire API
+
+#### React
+
+
+#### Lodash
+Lodash has a ton of convenient features for manipulating objects. `_.get` cuts the tedium out of defensively checking for keys in objects, `_.map` provides an es6-style iterator for objects, and `_.sort` is used to sort results, among other things.
+
+#### For a complete list of modules used in this project, check out [package.json](https://github.com/gopperman/car-rentals/blob/master/package.json).
+
+### CSS/Sass
+I'm using Sass as a CSS preprocessor, and BEM as a class-naming convention.
+
+## Debugging / Testing
+This app doesn't have unit tests, yet. #SorryNotSorry
+
+A variety of test can be found in `src/data` to test functionality and various error states without having to hit the API. Simply import the json into `App.js` and place it into the app state (rather than fetch).
+
+Another way to test error states would be to block or modify outgoing requests using Charles or your browser's developer tools.
 
 ## Next Steps
 
-There are obvious improvements that could happen in the future. I have logged a few of them as [issues](https://github.com/gopperman/car-rentals/issues)
+There are obvious improvements that could happen in the future. I have logged a few of them as [issues](https://github.com/gopperman/car-rentals/issues).
